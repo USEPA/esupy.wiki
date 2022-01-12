@@ -1,6 +1,6 @@
 ###  **Prerequisites**
 
-1. **Python 3.6.5 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+1. **Python 3.7.0 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. **pip**. Included as a default option with Python installation.
 
 ## **Installation of python module and dependencies**
